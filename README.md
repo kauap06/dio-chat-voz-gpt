@@ -1,2 +1,35 @@
-# dio-chat-voz-gpt
-projeto em python de chat por voz usando api do chatgpt feito para o bootcamp dio 
+
+Assistente de voz que grava o que você fala, transcreve com Whisper, consulta o ChatGPT e responde em voz.
+
+## Como funciona
+
+1. Grava o áudio do microfone por 5 segundos
+2. Transcreve com Whisper
+3. Envia a transcrição ao ChatGPT
+4. Responde em voz com gTTS
+
+## Requisitos
+
+- Python 3.x
+- FFmpeg instalado no sistema
+- Conta na [OpenAI](https://platform.openai.com) com créditos
+
+## Instalação
+
+```bash
+pip install sounddevice soundfile openai-whisper openai gtts
+```
+
+## Configuração
+
+No arquivo `app.py`, substitua a chave da OpenAI:
+
+```python
+client = OpenAI(api_key="SUA_CHAVE_AQUI")
+```
+
+## Uso
+
+```bash
+python app.py
+```
