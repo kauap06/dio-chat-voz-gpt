@@ -1,6 +1,8 @@
 
 Assistente de voz que grava o que você fala, transcreve com Whisper, consulta o ChatGPT e responde em voz.
 
+!Baseado no projeto apresentado pelo Especialista Venilton Falvo Jr no módulo <strong>Os Pilares Formais da IA: do Machine Learning á IA Generativa<strong>!
+
 ## Como funciona
 
 1. Grava o áudio do microfone por 5 segundos
